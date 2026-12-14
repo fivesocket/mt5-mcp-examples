@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "fivesocket-mt5": {
+      "url": "https://api.fivesocket.com/mcp"
+    }
+  }
+}
