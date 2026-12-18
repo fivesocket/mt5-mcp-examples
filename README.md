@@ -1,5 +1,7 @@
 # FiveSocket MT5 MCP & REST API Examples (Claude, ChatGPT, Cursor, Python, TypeScript)
 
+For REST calls from your own code, see the [MT5 REST API](https://fivesocket.com/mt5-rest-api) and the [REST examples](https://github.com/fivesocket/mt5-rest-api-examples).
+
 Ready-to-use configurations, starter prompts, and runnable code examples for connecting **MetaTrader 5 (MT5)** to **Claude (`claude.ai`, Claude Desktop, Claude Code)**, **ChatGPT (Web & Apps/Connectors)**, **Cursor**, **VS Code**, **Python**, and **TypeScript** using the hosted **FiveSocket MT5 MCP server** and REST API.
 
 - **Hosted MCP Server (Full / OAuth):** `https://api.fivesocket.com/mcp`
