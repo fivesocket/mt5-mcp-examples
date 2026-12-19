@@ -7,7 +7,7 @@ Ready-to-use configurations, starter prompts, and runnable code examples for con
 - **Hosted MCP Server (Full / OAuth):** `https://api.fivesocket.com/mcp`
 - **Hosted MCP Server (Read-Only):** `https://api.fivesocket.com/mcp/read`
 - **REST API Base:** `https://api.fivesocket.com/v1`
-- **Free to start:** Link an MT5 account for **7 days or 100 calls free** (no credit card required), or test immediately on the built-in read-only `demo` account. Paid plans start at **$9.99/mo** ([fivesocket.com/pricing](https://fivesocket.com/pricing)).
+- **Free to start:** Eligible workspaces can link one MT5 account for **7 days or 100 calls free, whichever comes first** (no credit card required). Anyone can start on the built-in read-only `demo` account. Paid plans start at **$9.99/mo** ([fivesocket.com/pricing](https://fivesocket.com/pricing)).
 - **Operated by:** Lalian Limited (registered in England & Wales, Company No. 13150614) · [Security & Trust](https://fivesocket.com/security) · [Live Status](https://api.fivesocket.com/ready)
 
 ---
